@@ -59,9 +59,6 @@ With dates defined:
 Dates not yet defined:
 - [Basel Computational Biology Conference 2027](https://www.bc2.ch/)
 - Planetary Science Wiki Edit-a-thon ([2026 edition](https://meta.wikimedia.org/wiki/Planetary_Science_Wiki_Edit-a-thon))- 
-- Wikimania
-- Wikimedia Hackathon
-- WikiCon
 - WikiCon NA
 - Wikiconvention francophone
 - itWikiCon
@@ -85,7 +82,14 @@ With dates defined:
   - Dec
 
 Dates not yet defined:
-* 
+- Wikimania
+- Wikimedia Hackathon
+- WikiCon
+- WikiCon NA
+- Wikiconvention francophone
+- itWikiCon
+- Wikimedia CEE meeting
+- GLAMWiki
 
 ## 2029
 
@@ -105,6 +109,14 @@ With dates defined:
 
 Dates not yet defined:
 * ☁️[IUCN World Conservation Congress](https://iucn.org/our-union/iucn-world-conservation-congress) 
+- Wikimania
+- Wikimedia Hackathon
+- WikiCon
+- WikiCon NA
+- Wikiconvention francophone
+- itWikiCon
+- Wikimedia CEE meeting
+- GLAMWiki
 
 
 ## 2030
