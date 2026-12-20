@@ -100,7 +100,7 @@ With dates defined:
   - Apr 
   - May 
   - Jun 
-  - Jul
+  - Jul ☁️[XXI International Botanical Congress](https://ibccapetown2029.co.za/)
   - Aug 
   - Sep
   - Oct
