@@ -52,7 +52,7 @@ With dates defined:
   - Jul
   - Aug ☁️[Wikimania 2027](https://wikimania.wikimedia.org/wiki/2027:Wikimania)
   - Sep ☁️[SEMANTiCS 2027](https://2027.semantics.cc/) (Bologna) / ☁️Open Access Tage (22.09.-24.09.2027 in Braunschweig)
-  - Oct ☁️[WikiCon 2027](https://de.wikipedia.org/wiki/Wikipedia:WikiCon_2027) / ☁️[Conference on Research Data Infrastructure 2027](https://www.nfdi.de/cordi-2027/) / ☁️[Fachtagung Katastrophenvorsorge](https://www.fachtagung-katastrophenvorsorge.de/)
+  - Oct ☁️[WikiCon 2027](https://de.wikipedia.org/wiki/Wikipedia:WikiCon_2027) / 🙋[Making Computational Workflows for Research FAIR: Foundations and the Future](https://www.dagstuhl.de/27411) / ☁️[Conference on Research Data Infrastructure 2027](https://www.nfdi.de/cordi-2027/) / ☁️[Fachtagung Katastrophenvorsorge](https://www.fachtagung-katastrophenvorsorge.de/)
   - Nov 
   - Dec
 
