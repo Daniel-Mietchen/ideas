@@ -57,7 +57,6 @@ With dates defined:
   - Dec
 
 Dates not yet defined:
-- [Basel Computational Biology Conference 2027](https://www.bc2.ch/)
 - Planetary Science Wiki Edit-a-thon ([2026 edition](https://meta.wikimedia.org/wiki/Planetary_Science_Wiki_Edit-a-thon))- 
 - WikiCon NA
 - Wikiconvention francophone
@@ -77,7 +76,7 @@ With dates defined:
   - Jul ☁️[European Congress of Mathematics](https://sites.google.com/view/bo-ecm2028)
   - Aug 
   - Sep
-  - Oct
+  - Oct ☁️[Basel Computational Biology Conference 2028](https://www.bc2.ch/)
   - Nov 
   - Dec
 
