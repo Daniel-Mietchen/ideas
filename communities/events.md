@@ -33,10 +33,8 @@ Publikationsmanagement der Leibniz-Gemeinschaft](https://www.leibniz.wiki/jahres
   - Dec 💻[Open Research Europe: a new chapter](https://indico.cern.ch/event/1727414/) / 🚫[3rd NFDI Metadata Workshop](https://www.nfdi.de/3rd-nfdi-metadata-workshop/) / 💻[Semantische Technologien als Grundlage neuer Monitoringmethoden](https://www.monitoringzentrum.de/veranstaltungen/vortragsreihe-des-monitoringzentrums-semantische-technologien-als-grundlage-neuer) / 🚫[Putting Data and Code Sharing Policies into Practice: Insights from a Major Biomedical Journal](https://www.berlin-university-alliance.de/commitments/research-quality/events/2026/20261203-opendata.html) / 🚫[Digitale Editionen als Publikationen im Diamond Open Access](https://diamond-open-access.de/workshop-digitale-editionen-im-diamond-open-access/) / 🙋[GLAM-Vernetzungs- und Koordinierungstreffen 2026](https://de.wikipedia.org/wiki/Wikipedia:GLAM/Berlin_2026) / 🙋FIZ Science Festival (Dec 9-11) / 🚫[Wikidata Editathon: Maritime Wissenswelten vernetzen](https://www.wikidata.org/wiki/Wikidata:Connecting_Maritime_Knowledge) / 🚫[Forum Wissenschaftskommunikation](https://wissenschaft-im-dialog.de/forum-wissenschaftskommunikation/) / 🚫[Schottische Musikparade](https://www.sparkassen-arena-jena.de/events/ralf-schmitz-859-801-403/) / 🚫[Mathematische Software als Gegenstand digitaler Edition. Geschichte, Philosophie und Praxis](https://www.edition-software.net/en/aktuelles/) / 🙋[2nd SeDOA Ideathon](https://eveeno.com/zweiter-ideathon_sedoa-innovation-lab)
 
 Dates not yet defined:
-- Scientists for Future Bundeskongress 2026
 - [2and3D photography](https://2and3dmagazine.rijksmuseum.nl/2026/)
 - WikiCon NA
-- GLAMWiki
 - Good Energy Festival ([2025](https://www.good-energy-festival.de/))
 
 ## 2027
@@ -61,7 +59,7 @@ Dates not yet defined:
 - Wikiconvention francophone
 - itWikiCon
 - Wikimedia CEE meeting
-- GLAMWiki
+- [GLAMWiki](https://meta.wikimedia.org/wiki/GLAM/Conferences)
 
 ## 2028
 
